@@ -1,6 +1,6 @@
 cask "razermon" do
-  version "0.3.2"
-  sha256 "ea31afddbb5a0b1b9ea1dfbf1ebd1124742813823b9a6987fbaf410ed5724fd7"
+  version "0.3.3"
+  sha256 "5dd841348c19f759e9924af7b6a256c02364d19a15d47541c7c41e63be88ad9e"
 
   url "https://github.com/ab4317/RazerMon/releases/download/v#{version}/RazerMon-#{version}-arm64.dmg"
   name "RazerMon"
